@@ -604,3 +604,27 @@ html{overflow-x:clip}
 .alexis-logo { width:92px; height:48px; border:0; border-radius:9px; background:#000; overflow:hidden; }
 .alexis-logo img { width:100%; height:100%; object-fit:contain; }
 @media(max-width:700px){.alexis-logo{width:72px;height:42px}.alexis-logo img{width:100%;height:100%}}
+
+/* Identidad inspirada en la marca compartida por Alexis. */
+:root { --ink:#141b24; --green:#273747; --lime:#ff5a5f; --sage:#e9edf0; --paper:#f5f5f3; --muted:#536171; --muted-dark:#677582; --line:rgba(20,27,36,.18); --blue:#e3444c; }
+.site-header { background:rgba(250,250,248,.97); }
+.menu-toggle span { background:#141b24; }
+.hero-shade { background:linear-gradient(90deg,rgba(12,20,31,.96),rgba(17,26,39,.72) 60%,rgba(17,26,39,.42)),linear-gradient(0deg,rgba(12,20,31,.8),transparent 55%); }
+.button-copper { background:#f34b52; color:#fff; box-shadow:0 10px 28px rgba(195,40,48,.3); }
+.button-copper:hover { background:#d9363e; color:#fff; }
+.hero .eyebrow,.contact .eyebrow { color:#ff9b9e; }
+.hero h1 em { color:#ff777b; }
+.floating-contact { width:58px; height:58px; display:grid; place-items:center; padding:0; background:#128c4c; border:2px solid white; color:white; }
+.floating-contact:hover { background:#087940; }
+.floating-wa-icon { width:31px; height:31px; }
+.floating-contact .floating-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+@media(max-width:760px){
+ .hero { min-height:0; display:block; }
+ .hero-shell { min-height:0; display:block; padding-top:48px; padding-bottom:56px; }
+ .hero-copy { width:100%; padding-top:0; }
+ .hero-console,.hero-index,.scroll-cue { display:none; }
+ .hero-footnote { max-width:none; margin-top:24px; color:#e3e7ea; }
+ .hero .eyebrow { line-height:1.6; }
+ .hero-actions { position:relative; z-index:1; }
+ .floating-contact { right:16px; bottom:max(16px,env(safe-area-inset-bottom)); padding:0; }
+}
