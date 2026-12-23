@@ -57,7 +57,7 @@
   if (form) {
     form.addEventListener('submit', (event) => {
       event.preventDefault();
-      if (!form.reportValidity()) return;
+      if (!form.reportValidity() || !message.value.trim()) return;
       if (!window.SiteSecurity || !window.SiteSecurity.contactAllowed() || !safePhone) {
         if (feedback) feedback.textContent = 'El contacto no está disponible en este momento.';
         return;
@@ -76,6 +76,7 @@
         preparedMessageLink.href = url.toString();
         preparedMessageLink.hidden = false;
       }
+      window.SiteConversions?.formSubmitted(form, 'whatsapp_handoff');
       window.open(url.toString(), '_blank', 'noopener,noreferrer');
       if (feedback) {
         feedback.textContent = 'Listo: revisá el mensaje en WhatsApp y elegí enviarlo.';
